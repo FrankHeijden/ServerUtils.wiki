@@ -1,0 +1,1 @@
+Welcome to the ServerUtils wiki! This Wiki contains most of the information for the configuration of ServerUtils, however, if you still have any questions don't hesitate to join the support Discord and ask a question in there: https://discord.gg/WJGvzue
